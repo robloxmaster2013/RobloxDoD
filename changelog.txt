@@ -1,0 +1,21 @@
+Muscovy now starts at war with Novgorod day 1, has a decision to be able to full siege it once they siege the capital state 
+Ottoman Empire now loses cores on Egypt when going european path
+Ottoman Empire no longer accepts Serbian or Croat on european path but now accepts romanian, can still core Serbia and Montenegro 
+Ottoman Empire Ankara path now accepts Azeri
+Aragon no longer has the 5 attack, now has Army Professionalism and a 4 attack to compensate for the meme river
+Moravia has been upgraded to a large state to prevent countries from taking it and Bohemia in 1 war, 100k pops have been moved from Bohemia state and 100k pops have been added to Moravia
+Japan gets naval base tech but loses two other naval techs
+Beornia gets their "Amerigan Cone" decision from base DoD which cores some regions in the Incas
+Spain can now core Cuba and Puerto Rico for core ports
+Prussia and Lithuania PLC substates now start in Bohemia's sphere and now have artillery rather than infantry, hetmanate and belarus have had one infantry replaced with a hussar 
+Infamy reduction has been scaled down to .2 and a "lack of international code" modifier has been added until 1848 that gives -.07 infamy reduction
+Bohemia can now form elbians if they control or sphere all of burgundy's north german spheres except for berg (prev required scandinavian sphereling oldenberg) 
+Literacy for bohemian pops increased from .50 to .53 
+Beornia now has a seperate path for a South American Holy Britannian Empire formable which give Lotharian and Afro Amerigan accepted as well as cores over most of Ameriga
+Lotharingia is no longer be considered a playable tag
+Initial tier 2 focus now only gives 150% assim rate and added tiered assim focus going from 225 -> 300 -> 350 -> 400 with each psychology tech
+Gave a 30% assim bonus to the respective pop groups for the following decisions: Scandinavian Nordtyskland and Claim Ireland, Burgundian Dominate France, Incan dominance in Granada
+PLC Muscovy and Ottoman Empire now all have a decision that will greatly increase the assimilation of Crimean pops if they own all of their cores with NatnImp. Only one nation will be able to take the decision
+Scandinavia now starts cordial 25 with Muscovy
+Re-added the ability to do overseas coring for states that are a majority of your accepted or primary cultures
+Removed Caucasian Minor culture entirely and replaced in areas with Tatar Armenian or Azeri
