@@ -19,3 +19,5 @@ PLC Muscovy and Ottoman Empire now all have a decision that will greatly increas
 Scandinavia now starts cordial 25 with Muscovy
 Re-added the ability to do overseas coring for states that are a majority of your accepted or primary cultures
 Removed Caucasian Minor culture entirely and replaced in areas with Tatar Armenian or Azeri
+Removed 9 ports from Gran Colombia via state consolidation
+Removed 5 ports from Arcadia via state consolidation
