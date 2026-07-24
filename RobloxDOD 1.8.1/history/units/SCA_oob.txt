@@ -1,283 +1,347 @@
-
-SAR = {
+NOV = {
 	value = 125		#relation
 	level = 5		#3=cordial, 4 = friendly, 5 sphere
 	influence_value = 25
 }
-LOM = {
-	value = 125		#relation
-	level = 4		#3=cordial, 4 = friendly, 5 sphere
-	influence_value = 25
-}
-MDR = {
+PSV = {
 	value = 125		#relation
 	level = 5		#3=cordial, 4 = friendly, 5 sphere
 	influence_value = 25
 }
-TRA = {
+OLD = {
 	value = 125		#relation
 	level = 5		#3=cordial, 4 = friendly, 5 sphere
 	influence_value = 25
 }
-army = {
-	name = "Garde Royale"
-	location = 425
-	regiment = {
-		name= "1.Garde Royale"
-		type = hussar
-		home = 425
-	}
-
-	regiment = {
-		name= "2.Garde Royale"
-		type = infantry
-		home = 420
-	}
-
-	regiment = {
-		name= "3.Garde Royale"
-		type = infantry
-		home = 421
-	}
-
-	regiment = {
-		name= "4.Garde Royale"
-		type = infantry
-		home = 422
-	}
-	
-	regiment = {
-		name= "1.Cavalerie de la Garde"
-		type = infantry
-		home = 423
-	}
-
-	regiment = {
-		name= "2.Cavalerie de la Garde"
-		type = artillery
-		home = 424
-	}
-
-	regiment = {
-		name= "3.Cavalerie de la Garde"
-		type = artillery
-		home = 418
-	}
-
-	regiment = {
-		name= "4.Cavalerie de la Garde"
-		type = artillery
-		home = 417
-	}
-	
-	regiment = {
-		name= "1.2ème Division"
-		type = artillery
-		home = 416
-	}
-	
-	regiment = {
-		name= "1.3ème Division"
-		type = artillery
-		home = 415
-	}
+BER = {
+	value = 125		#relation
+	level = 5		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 25
+}
+SIN = {
+	value = 125		#relation
+	level = 5		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 25
+}
+JOD = {
+	value = 125		#relation
+	level = 5		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 25
+}
+MUS = {
+	value = 25		#relation
+	level = 3		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 25
 }
 army = {
-	name = "Garde Royale"
-	location = 458
+	name = "Svenska Armén"
+	location = 322
 	regiment = {
-		name= "1.Garde Royale"
+		name= "Svea Livgarde"
 		type = hussar
-		home = 458
+		home = 322
 	}
 
 	regiment = {
-		name= "2.Garde Royale"
+		name= "Södermanlands Regemente"
 		type = infantry
-		home = 458
+		home = 326
 	}
 
 	regiment = {
-		name= "3.Garde Royale"
+		name= "Första Livgrenadjärregementet"
 		type = infantry
-		home = 458
+		home = 325
 	}
 
 	regiment = {
-		name= "4.Garde Royale"
+		name= "Upplands Regemente"
 		type = infantry
-		home = 458
+		home = 324
 	}
-	
+
 	regiment = {
-		name= "1.Cavalerie de la Garde"
+		name= "Västgöta Regemente"
 		type = infantry
-		home = 459
+		home = 330
 	}
 
 	regiment = {
-		name= "2.Cavalerie de la Garde"
+		name= "Kalmar Regemente"
 		type = artillery
-		home = 444
+		home = 332
 	}
 
 	regiment = {
-		name= "3.Cavalerie de la Garde"
+		name= "Jönköpings Regemente"
 		type = artillery
-		home = 442
+		home = 333
 	}
 
 	regiment = {
-		name= "4.Cavalerie de la Garde"
+		name= "Södra Skånska Infanteriregementet"
 		type = artillery
-		home = 447
+		home = 334
 	}
-	
+
 	regiment = {
-		name= "1.2ème Division"
+		name= "Kronprinsens Husarregemente"
 		type = artillery
-		home = 447
+		home = 335
 	}
-	
+
 	regiment = {
-		name= "1.3ème Division"
+		name= "Norrlands Dragonregemente"
 		type = artillery
-		home = 447
+		home = 321
 	}
+
 }
 army = {
-	name = "Garde Royale"
-	location = 303
+	name = "Svenska Armén"
+	location = 330
 	regiment = {
-		name= "1.Garde Royale"
+		name= "Svea Livgarde"
 		type = hussar
-		home = 303
+		home = 305
 	}
 
 	regiment = {
-		name= "2.Garde Royale"
+		name= "Södermanlands Regemente"
 		type = infantry
-		home = 302
+		home = 309
 	}
 
 	regiment = {
-		name= "3.Garde Royale"
+		name= "Första Livgrenadjärregementet"
 		type = infantry
-		home = 301
+		home = 310
 	}
 
 	regiment = {
-		name= "4.Garde Royale"
+		name= "Upplands Regemente"
 		type = infantry
-		home = 300
+		home = 313
 	}
-	
+
 	regiment = {
-		name= "1.Cavalerie de la Garde"
+		name= "Västgöta Regemente"
 		type = infantry
-		home = 300
+		home = 317
 	}
 
 	regiment = {
-		name= "2.Cavalerie de la Garde"
+		name= "Kalmar Regemente"
 		type = artillery
-		home = 300
+		home = 322
 	}
 
 	regiment = {
-		name= "3.Cavalerie de la Garde"
+		name= "Jönköpings Regemente"
 		type = artillery
-		home = 300
+		home = 322
 	}
 
 	regiment = {
-		name= "4.Cavalerie de la Garde"
+		name= "Södra Skånska Infanteriregementet"
 		type = artillery
-		home = 294
+		home = 323
 	}
-	
+
 	regiment = {
-		name= "1.2ème Division"
+		name= "Kronprinsens Husarregemente"
 		type = artillery
-		home = 295
+		home = 327
 	}
-	
+
 	regiment = {
-		name= "1.3ème Division"
+		name= "Norrlands Dragonregemente"
 		type = artillery
-		home = 297
+		home = 328
 	}
+
 }
 army = {
-	name = "Garde Royale"
-	location = 263
+	name = "Danske Haeren"
+	location = 372
 	regiment = {
-		name= "1.Garde Royale"
+		name= "1.1. Infanteridivision"
+		type = infantry
+		home = 372
+	}
+
+	regiment = {
+		name= "2.1. Infanteridivision"
+		type = infantry
+		home = 372
+	}
+
+	regiment = {
+		name= "3.1. Infanteridivision"
+		type = infantry
+		home = 372
+	}
+	
+	regiment = {
+		name= "1.2. Infanteridivision"
+		type = infantry
+		home = 366
+	}
+
+	regiment = {
+		name= "1.2. Infanteridivision"
+		type = artillery
+		home = 366
+	}
+
+	regiment = {
+		name= "2.2. Infanteridivision"
+		type = artillery
+		home = 366
+	}
+	regiment = {
+		name= "3.2. Infanteridivision"
+		type = artillery
+		home = 369
+	}
+	regiment = {
+		name= "4.2. Infanteridivision"
+		type = artillery
+		home = 373
+	}
+	regiment = {
+		name= "5.2. Infanteridivision"
+		type = artillery
+		home = 366
+	}
+	regiment = {
+		name= "1.1. Kavalleridivision"
 		type = hussar
-		home = 263
+		home = 373
+	}
+
+}
+army = {
+	name = "Pomeranian Army"
+	location = 546
+	regiment = {
+		name= "1.1. Infanteridivision"
+		type = infantry
+		home = 546
 	}
 
 	regiment = {
-		name= "2.Garde Royale"
+		name= "2.1. Infanteridivision"
 		type = infantry
-		home = 265
+		home = 546
 	}
 
 	regiment = {
-		name= "3.Garde Royale"
+		name= "3.1. Infanteridivision"
 		type = infantry
-		home = 264
-	}
-
-	regiment = {
-		name= "4.Garde Royale"
-		type = infantry
-		home = 259
+		home = 679
 	}
 	
 	regiment = {
-		name= "1.Cavalerie de la Garde"
+		name= "1.2. Infanteridivision"
 		type = infantry
-		home = 258
+		home = 680
 	}
 
 	regiment = {
-		name= "2.Cavalerie de la Garde"
+		name= "1.2. Infanteridivision"
 		type = artillery
-		home = 261
+		home = 547
+	}
+	regiment = {
+		name= "2.2. Infanteridivision"
+		type = artillery
+		home = 545
+	}
+	regiment = {
+		name= "3.2. Infanteridivision"
+		type = artillery
+		home = 548
+	}
+	regiment = {
+		name= "4.2. Infanteridivision"
+		type = artillery
+		home = 548
+	}
+	regiment = {
+		name= "5.2. Infanteridivision"
+		type = artillery
+		home = 544
+	}
+	regiment = {
+		name= "1.1. Kavalleridivision"
+		type = hussar
+		home = 530
+	}
+
+}
+army = {
+	name = "5th Army"
+	location = 369
+	regiment = {
+		name= "1.1. Infanteridivision"
+		type = artillery
+		home = 2213
 	}
 
 	regiment = {
-		name= "3.Cavalerie de la Garde"
+		name= "4.1. Infanteridivision"
 		type = artillery
-		home = 262
+		home = 2215
 	}
 
 	regiment = {
-		name= "4.Cavalerie de la Garde"
+		name= "3.1. Infanteridivision"
 		type = artillery
-		home = 260
+		home = 1455
 	}
 	
 	regiment = {
-		name= "1.2ème Division"
+		name= "1.2. Infanteridivision"
 		type = artillery
-		home = 256
+		home = 1456
 	}
-	
+
 	regiment = {
-		name= "1.3ème Division"
+		name= "1.2. Infanteridivision"
 		type = artillery
-		home = 254
+		home = 1457
 	}
+	regiment = {
+		name= "2.2. Infanteridivision"
+		type = artillery
+		home = 1463
+	}
+	regiment = {
+		name= "3.2. Infanteridivision"
+		type = artillery
+		home = 372
+	}
+	regiment = {
+		name= "4.2. Infanteridivision"
+		type = artillery
+		home = 372
+	}
+	regiment = {
+		name= "5.2. Infanteridivision"
+		type = artillery
+		home = 373
+	}
+	regiment = {
+		name= "1.1. Kavalleridivision"
+		type = hussar
+		home = 373
+	}
+
 }
 navy = {
-	name = "French Navy"
-	location = 420
-		ship = {
-		name= "manowar"
-		type = manowar
-	}
+	name = "Scandinavian Navy"
+	location = 372
 	ship = {
 		name= "manowar"
 		type = manowar
@@ -377,122 +441,6 @@ navy = {
 	ship = {
 		name= "manowar"
 		type = manowar
-	}
-	ship = {
-		name= "manowar"
-		type = manowar
-	}
-	ship = {
-		name= "manowar"
-		type = manowar
-	}
-	ship = {
-		name= "manowar"
-		type = manowar
-	}
-	ship = {
-		name= "manowar"
-		type = manowar
-	}
-	ship = {
-		name= "manowar"
-		type = manowar
-	}
-	ship = {
-		name= "manowar"
-		type = manowar
-	}
-	ship = {
-		name= "manowar"
-		type = manowar
-	}
-	ship = {
-		name= "manowar"
-		type = manowar
-	}
-	ship = {
-		name= "manowar"
-		type = manowar
-	}
-	ship = {
-		name= "manowar"
-		type = manowar
-	}
-	ship = {
-		name= "manowar"
-		type = manowar
-	}
-	ship = {
-		name= "manowar"
-		type = manowar
-	}
-	ship = {
-		name= "manowar"
-		type = manowar
-	}
-	ship = {
-		name= "manowar"
-		type = manowar
-	}
-	ship = {
-		name= "frigate"
-		type = frigate
-	}
-	ship = {
-		name= "frigate"
-		type = frigate
-	}
-	ship = {
-		name= "frigate"
-		type = frigate
-	}
-	ship = {
-		name= "frigate"
-		type = frigate
-	}
-	ship = {
-		name= "frigate"
-		type = frigate
-	}
-	ship = {
-		name= "frigate"
-		type = frigate
-	}
-	ship = {
-		name= "frigate"
-		type = frigate
-	}
-	ship = {
-		name= "frigate"
-		type = frigate
-	}
-	ship = {
-		name= "frigate"
-		type = frigate
-	}
-	ship = {
-		name= "frigate"
-		type = frigate
-	}
-	ship = {
-		name= "frigate"
-		type = frigate
-	}
-	ship = {
-		name= "frigate"
-		type = frigate
-	}
-	ship = {
-		name= "frigate"
-		type = frigate
-	}
-	ship = {
-		name= "frigate"
-		type = frigate
-	}
-	ship = {
-		name= "frigate"
-		type = frigate
 	}
 	ship = {
 		name= "frigate"
@@ -673,6 +621,46 @@ navy = {
 	ship = {
 		name= "transport"
 		type = clipper_transport
+	}	
+	ship = {
+		name= "transport"
+		type = clipper_transport
+	}
+	ship = {
+		name= "transport"
+		type = clipper_transport
+	}
+	ship = {
+		name= "transport"
+		type = clipper_transport
+	}	
+	ship = {
+		name= "transport"
+		type = clipper_transport
+	}	
+	ship = {
+		name= "transport"
+		type = clipper_transport
+	}	
+	ship = {
+		name= "transport"
+		type = clipper_transport
+	}	
+	ship = {
+		name= "transport"
+		type = clipper_transport
+	}	
+	ship = {
+		name= "transport"
+		type = clipper_transport
+	}	
+	ship = {
+		name= "transport"
+		type = clipper_transport
+	}	
+	ship = {
+		name= "transport"
+		type = clipper_transport
 	}
 	ship = {
 		name= "transport"
@@ -714,4 +702,4 @@ navy = {
 		name= "transport"
 		type = clipper_transport
 	}
-}	
+}

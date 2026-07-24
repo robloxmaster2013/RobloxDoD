@@ -74,4 +74,5 @@ reunite_the_diaspora = {
 		ENG_2491 = {add_core = DNG}
 		ENG_2497 = {add_core = DNG}
 		}
-}	
+	}	
+}
