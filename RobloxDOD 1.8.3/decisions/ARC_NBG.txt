@@ -24,7 +24,6 @@ political_decisions = {
 			VIN_4 = {add_core = THIS}
 			PLA_3 = {add_core = THIS}
 			PLA_5 = {add_core = THIS}
-			PLA_6 = {add_core = THIS}
 			set_country_flag = dominate_arc_nbg
 		}
 	}

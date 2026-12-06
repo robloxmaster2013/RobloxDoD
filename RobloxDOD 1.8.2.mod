@@ -1,5 +1,0 @@
-name = "RobloxDoD 1.8.2"
-path = "mod/RobloxDoD 1.8.2"
-user_dir = "RobloxDoD 1.8.2"
-replace_path = "decisions"
-replace_path = "events"

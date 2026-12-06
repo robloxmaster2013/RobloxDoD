@@ -1,0 +1,5 @@
+name = "RobloxDoD 1.8.3"
+path = "mod/RobloxDoD 1.8.3"
+user_dir = "RobloxDoD 1.8.3"
+replace_path = "decisions"
+replace_path = "events"
